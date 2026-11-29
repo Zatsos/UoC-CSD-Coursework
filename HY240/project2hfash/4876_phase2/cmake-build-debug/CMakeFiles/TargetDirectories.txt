@@ -1,0 +1,3 @@
+C:/Users/Peozeoulo/Desktop/simotren/cmake-build-debug/CMakeFiles/simotren.dir
+C:/Users/Peozeoulo/Desktop/simotren/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Peozeoulo/Desktop/simotren/cmake-build-debug/CMakeFiles/rebuild_cache.dir

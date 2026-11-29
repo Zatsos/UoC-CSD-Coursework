@@ -1,0 +1,6 @@
+1) Unzip το project
+2) Installation του *latest* Tomcat (10.x.x)
+3) Installation του XAMPP και άνοιγμα του Apache και MySQL
+5) Installation του Intellij (στη περίπτωση μας, μπορείτε και άλλο IDE)
+6) Φόρτωση του war_exploded artifact και σεττάρισμα/δημιουργία local Tomcat server
+7) Run στον Tomcat Server

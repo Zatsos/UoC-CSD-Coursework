@@ -1,0 +1,58 @@
+.registrationFormTitle{
+    position: absolute;
+    top: 0;
+    left: 850px;
+}
+
+.registrationForm{
+    position: absolute;
+    border: 5px solid black;
+    padding: 10px;
+    opacity: 100%;
+    width: 400px;
+    top: 70px;
+    left: 750px;
+}
+
+.registrationButton{
+    position: relative;
+    /*top: 760px;*/
+    left:180px;
+}
+
+/* Needed for vertical spacing between fields. */
+.formGroup{
+    margin-bottom: 10px;
+}
+
+.errorMsg{
+    font-size: 16px;
+    color: crimson;
+    visibility: hidden;
+}
+
+.passStrengthMsg{
+    font-size: 16px;
+    color: white;
+}
+
+.map {
+    height: 0;  /*200 when full out*/
+    width: 0;   /*200 when full out*/
+    padding-bottom: 10px;
+}
+
+/* Necessary for background image optimization. */
+.bg-image {
+    background-image: url(https://images.saymedia-content.com/.image/t_share/MTc4NzM1OTc4MzE0MzQzOTM1/how-to-create-cool-website-backgrounds-the-ultimate-guide.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 150vh;
+    box-sizing: border-box;
+}
+
+html,body{
+    margin: 0;
+    padding: 0;
+}

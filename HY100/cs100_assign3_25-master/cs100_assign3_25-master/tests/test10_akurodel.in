@@ -1,0 +1,4 @@
+--reset
+--insert A 2000 1
+--delete X
+--list-all

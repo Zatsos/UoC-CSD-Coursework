@@ -1,0 +1,4 @@
+--reset
+--insert Movie 2000 10
+--insert Movie 1999 20
+--list-all

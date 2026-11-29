@@ -1,0 +1,7 @@
+--reset
+--insert Zulu 2000 5
+--insert Alpha 1999 2
+--insert Echo 2010 7
+--insert Beta 1980 1
+--sort
+--list-all

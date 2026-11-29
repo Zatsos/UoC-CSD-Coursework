@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="ServletWithDatabaseConnection2023_2024_Maven" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="Ask3" target="1.7" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="Ask3" options="-endorseddirs C:\Users\Giorgos\Desktop\ServletWithDatabaseConnection2023_2024_Maven\target/endorsed" />
+      <module name="ServletWithDatabaseConnection2023_2024_Maven" options="-endorseddirs &quot;C:\Users\Peozeoulo\Desktop\MPOUNTALANTWNAKHS\project ig\software\webproject\ServletWithDatabaseConnection2023_2024_Maven\target/endorsed&quot;" />
+    </option>
+  </component>
+</project>

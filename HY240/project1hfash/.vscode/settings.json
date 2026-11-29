@@ -1,0 +1,6 @@
+{
+    "C_Cpp.errorSquiggles": "enabled",
+    "files.associations": {
+        "streaming_service.h": "c"
+    }
+}
